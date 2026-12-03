@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-02T09:19:10.896Z",
+  "updated": "2026-12-03T11:45:18.724Z",
   "guildId": "1554210300377563226",
   "channelId": "1554214242432065598",
   "announcements": [
+    {
+      "id": "1577933915497168968",
+      "timestamp": "2026-12-03T06:26:02.049000+00:00",
+      "edited": false,
+      "author": {
+        "name": "Carl-bot",
+        "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.png?size=64"
+      },
+      "content": "**remco20980** asks: What should we do with the server? \n\n1⃣: Keep It\n2⃣:  change it into a studio\n3⃣:  Something else by dropping a suggestion in #💡┃suggestions・🍂",
+      "embeds": [],
+      "components": [],
+      "componentsV2": false,
+      "attachments": 0,
+      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1577933915497168968"
+    },
     {
       "id": "1568749209308500149",
       "timestamp": "2026-11-07T22:09:17.450000+00:00",
@@ -150,7 +165,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b10b812&is=6b0f6692&hm=729e531cf392088474e7d520e509041a14b4ce96443785a0c8f069da55fce7a2&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b120992&is=6b10b812&hm=2c6caf042438fa654bf29a7994dc225a1b84e13a7277c2de5b49e3419e341e1e&",
                   "description": ""
                 }
               ]
@@ -204,7 +219,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558901767499030658/divider_bar.png?ex=6b110528&is=6b0fb3a8&hm=e5436c4ccf8d69d25831c90e1b623b19b83e0a9c6eda3c5ea1c2bac4609562dd&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558901767499030658/divider_bar.png?ex=6b1256a8&is=6b110528&hm=6f7d7ee525ad42ade03f84abdf55fa3eb3c2c09a48625e745124a10ddf83880a&",
                   "description": ""
                 }
               ]
@@ -258,7 +273,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558609206985228308/divider_bar.png?ex=6b109d70&is=6b0f4bf0&hm=4a557401c1c789a225ad4c8793c29956755412d5d4d120415a0f974ad57d4b7e&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558609206985228308/divider_bar.png?ex=6b1297b0&is=6b114630&hm=3bb8ac7bed5e3b1c13140b9fc93337a45ae420ed634657680b7375369e9dfe31&",
                   "description": ""
                 }
               ]
@@ -312,7 +327,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558485517509595136/divider_bar.png?ex=6b10d2fe&is=6b0f817e&hm=51dd28289442d89cfdce4ac633da093ef11072c7e453efd16913c339d0312d32&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558485517509595136/divider_bar.png?ex=6b12247e&is=6b10d2fe&hm=d28b34319c24decd2d77a81f0d4bf10df0431617214a58c667ca47f866e2f3ed&",
                   "description": ""
                 }
               ]

@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-03T11:45:18.724Z",
+  "updated": "2026-12-04T07:25:08.669Z",
   "guildId": "1554210300377563226",
   "channelId": "1554214242432065598",
   "announcements": [
+    {
+      "id": "1578198371829813453",
+      "timestamp": "2026-12-03T23:56:53.352000+00:00",
+      "edited": false,
+      "author": {
+        "name": "Remco",
+        "avatar": "https://cdn.discordapp.com/avatars/1412451869636300883/2e577921c5a48736a54886dee0a2c0a9.png?size=64"
+      },
+      "content": "Let's vote. Deadline is Sat, 12 Dec 2026 17:00:00 GMT \n\n@here",
+      "embeds": [],
+      "components": [],
+      "componentsV2": false,
+      "attachments": 0,
+      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1578198371829813453"
+    },
     {
       "id": "1577933915497168968",
       "timestamp": "2026-12-03T06:26:02.049000+00:00",
@@ -165,7 +180,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b120992&is=6b10b812&hm=2c6caf042438fa654bf29a7994dc225a1b84e13a7277c2de5b49e3419e341e1e&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b135b12&is=6b120992&hm=c5c61c271a9fb4203bfe6d93a13a8d7a06a2e2a8ca41c9b1e982957cb5eecd90&",
                   "description": ""
                 }
               ]
@@ -219,7 +234,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558901767499030658/divider_bar.png?ex=6b1256a8&is=6b110528&hm=6f7d7ee525ad42ade03f84abdf55fa3eb3c2c09a48625e745124a10ddf83880a&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558901767499030658/divider_bar.png?ex=6b13a828&is=6b1256a8&hm=26094a80874a4f7450318dedb0bbac155cfc80f3d88f5c18937608040d7b094e&",
                   "description": ""
                 }
               ]
@@ -273,7 +288,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558609206985228308/divider_bar.png?ex=6b1297b0&is=6b114630&hm=3bb8ac7bed5e3b1c13140b9fc93337a45ae420ed634657680b7375369e9dfe31&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558609206985228308/divider_bar.png?ex=6b134070&is=6b11eef0&hm=36831130f0337bc369257b3c11a74ef7c7e4f7bec32ed1e2c3d4115b00575954&",
                   "description": ""
                 }
               ]
@@ -327,7 +342,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558485517509595136/divider_bar.png?ex=6b12247e&is=6b10d2fe&hm=d28b34319c24decd2d77a81f0d4bf10df0431617214a58c667ca47f866e2f3ed&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558485517509595136/divider_bar.png?ex=6b1375fe&is=6b12247e&hm=5ce824727724dcf630c93f547f60bf4a4e5a5f0c03d949e0dac1305cb39647bf&",
                   "description": ""
                 }
               ]

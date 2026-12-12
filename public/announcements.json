@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-11T16:54:54.327Z",
+  "updated": "2026-12-12T08:33:06.516Z",
   "guildId": "1554210300377563226",
   "channelId": "1554214242432065598",
   "announcements": [
+    {
+      "id": "1581063283933315225",
+      "timestamp": "2026-12-11T21:41:01.625000+00:00",
+      "edited": false,
+      "author": {
+        "name": "Gameclipsps5",
+        "avatar": "https://cdn.discordapp.com/avatars/1412451869636300883/2e577921c5a48736a54886dee0a2c0a9.png?size=64"
+      },
+      "content": "@everyone lat ping",
+      "embeds": [],
+      "components": [],
+      "componentsV2": false,
+      "attachments": 0,
+      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1581063283933315225"
+    },
     {
       "id": "1579888225042829393",
       "timestamp": "2026-12-08T15:51:45.754000+00:00",
@@ -195,7 +210,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b1d3e52&is=6b1becd2&hm=ad41d8cb60e03463bb813efd803594b7b17569c67e23a0863ed2b12903df0f97&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b1de712&is=6b1c9592&hm=013f3c00cd28fc3410f6d70bf318f8f026d984453fd250e6d78596b465494c9e&",
                   "description": ""
                 }
               ]
@@ -249,7 +264,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558901767499030658/divider_bar.png?ex=6b1ce2a8&is=6b1b9128&hm=5465fa24c01d641b259f799998d38693ea85b652dcfc11ae02525ce0d7117ad0&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558901767499030658/divider_bar.png?ex=6b1e3428&is=6b1ce2a8&hm=ce1ad4f0ae685c2435585245fc976423cac64257ac3600fdc33375a461f6a884&",
                   "description": ""
                 }
               ]
@@ -303,7 +318,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558609206985228308/divider_bar.png?ex=6b1d23b0&is=6b1bd230&hm=bdd5a54b0d9d0c140572feaba572084e17f40396e88bc8e6174e03621347d0b1&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558609206985228308/divider_bar.png?ex=6b1dcc70&is=6b1c7af0&hm=bcd05fafadd4783cb7977aed72da7753f34aa1d400ef35df3c774f76c7648773&",
                   "description": ""
                 }
               ]
@@ -357,7 +372,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558485517509595136/divider_bar.png?ex=6b1d593e&is=6b1c07be&hm=5a1666bdb0c0f37af1319e41a015a831774f6205e98ccd8bf63ef8d0799e3372&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558485517509595136/divider_bar.png?ex=6b1e01fe&is=6b1cb07e&hm=6c0d85c56a759c8a2b2767e9244f5c91e9bc19ae9a1f7dc2a0a39f1490dcdc3a&",
                   "description": ""
                 }
               ]
@@ -368,21 +383,6 @@
       "componentsV2": true,
       "attachments": 0,
       "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1558485518033879140"
-    },
-    {
-      "id": "1554223673681121411",
-      "timestamp": "2026-09-28T20:09:59.885000+00:00",
-      "edited": true,
-      "author": {
-        "name": "noah",
-        "avatar": "https://cdn.discordapp.com/embed/avatars/5.png"
-      },
-      "content": "# 🚧 UNDER DEVELOPMENT 🚧\n## Laredo, TX - Border Roleplay\n\n> **The border is being built.**\n> Our Discord and Roblox game are currently under construction.\n\n### 🔧 What's Happening\n- Discord channels, roles, and systems are being set up\n- The Roblox map and scripts are in development\n- Departments and ranks are being finalized\n- Rules may change before launch\n\n### ✅ What You Can Do\n- Read the rules in #rules\n- Verify in #verify\n- Share ideas in #suggestions\n- Keep notifications on for #announcements\n\n### ⚠️ Please Note\n- Sessions are **not open yet**\n- Applications are **not open yet**\n- Some channels may change or be missing while we build\n- Please do not DM staff asking for release dates\n\n|| @everyone ||",
-      "embeds": [],
-      "components": [],
-      "componentsV2": false,
-      "attachments": 0,
-      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1554223673681121411"
     }
   ]
 }

@@ -1,8 +1,38 @@
 {
-  "updated": "2026-12-30T21:03:26.029Z",
+  "updated": "2026-12-31T01:39:58.279Z",
   "guildId": "1554210300377563226",
   "channelId": "1554214242432065598",
   "announcements": [
+    {
+      "id": "1588002279703974004",
+      "timestamp": "2026-12-31T01:14:07.137000+00:00",
+      "edited": false,
+      "author": {
+        "name": "Gameclipsps5",
+        "avatar": "https://cdn.discordapp.com/avatars/1412451869636300883/2e577921c5a48736a54886dee0a2c0a9.png?size=64"
+      },
+      "content": "Will run this for 4 days then i will leave the server as i do not have ownership, @noah  is not on at most times so it will be waiting for him to remove the actual server",
+      "embeds": [],
+      "components": [],
+      "componentsV2": false,
+      "attachments": 0,
+      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1588002279703974004"
+    },
+    {
+      "id": "1588001891785383956",
+      "timestamp": "2026-12-31T01:12:34.650000+00:00",
+      "edited": false,
+      "author": {
+        "name": "Carl-bot",
+        "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.png?size=64"
+      },
+      "content": "**remco20980** asks: do you want to join one of these 2 servers made by me?\nEither Connection wich is a new bot that is still a W.I.P or my twitch community server? \n\n1⃣: Twitch\n2⃣:  Connection\n3⃣:  No",
+      "embeds": [],
+      "components": [],
+      "componentsV2": false,
+      "attachments": 0,
+      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1588001891785383956"
+    },
     {
       "id": "1581063283933315225",
       "timestamp": "2026-12-11T21:41:01.625000+00:00",
@@ -210,7 +240,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b364ad2&is=6b34f952&hm=43f611ccdad6e57c11daead438d01317730837903cb88a8b8016a50c109f7505&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b36f392&is=6b35a212&hm=ccbbcf51637b952a1bbdc3173b8e8658a1b5cd26a9e087fb66bb7064f0ae4de7&",
                   "description": ""
                 }
               ]
@@ -275,114 +305,6 @@
       "componentsV2": true,
       "attachments": 0,
       "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1558901767926714510"
-    },
-    {
-      "id": "1558609207345807433",
-      "timestamp": "2026-10-10T22:36:32.590000+00:00",
-      "edited": false,
-      "author": {
-        "name": "Laredo Utilities",
-        "avatar": "https://cdn.discordapp.com/avatars/1557826800661307513/1bfa2b783f0a5c560691b762fb756c26.png?size=64"
-      },
-      "content": "",
-      "embeds": [],
-      "components": [
-        {
-          "type": 17,
-          "components": [
-            {
-              "type": 10,
-              "content": "## 📢 Mental health day"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 10,
-              "content": "💚 World Mental Health Day — October 10\n\nRemember, you are never alone. It's okay to ask for help, and your mental health matters. Be kind to others and check in on your friends. 💚\n\n📞 Helplines\n\n🇳🇴 Norway:\n\n* Mental Helse: 116 123\n\n* Children and Young People: 116 111\n\n* Emergency: 113\n\n* Online support: [https://findahelpline.com/](https://findahelpline.com/)\n\n🌍 Worldwide: [https://findahelpline.com/](https://findahelpline.com/)\n\nYou matter. You are not alone. 💚"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 10,
-              "content": "-# Announced by @ONYX • Sat, 10 Oct 2026 22:36:32 GMT"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 12,
-              "items": [
-                {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558609206985228308/divider_bar.png?ex=6b363030&is=6b34deb0&hm=22ceccdb27dd5fb00272b3986cb8d5029d3dc1367504e7411eae50f3d0ed2381&",
-                  "description": ""
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "componentsV2": true,
-      "attachments": 0,
-      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1558609207345807433"
-    },
-    {
-      "id": "1558485518033879140",
-      "timestamp": "2026-10-10T14:25:02.760000+00:00",
-      "edited": false,
-      "author": {
-        "name": "Laredo Utilities",
-        "avatar": "https://cdn.discordapp.com/avatars/1557826800661307513/1bfa2b783f0a5c560691b762fb756c26.png?size=64"
-      },
-      "content": "",
-      "embeds": [],
-      "components": [
-        {
-          "type": 17,
-          "components": [
-            {
-              "type": 10,
-              "content": "## 📢 HUGE REHALL"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 10,
-              "content": "Hey everyone,\nWe’ve just pushed a major update to the server and our bot. Here’s everything you need to know:\n🤖 Bot Update\nNew & improved commands\nFaster response times\nBetter logging and moderation tools\nFixed several bugs reported by staff\nOnline 24/7\n\n🔄 Discord Overhaul\nThe entire server has been reorganized for better structure and easier navigation.\n\nChannels, categories, and voice channels have been cleaned up and themed around Laredo.\n🎭 New Roles\nWe’ve added new roles to better organize the community and staff:\n\nUpdated department roles\nNew staff ranking roles\nSpecial access roles for scenes & sessions\n\n🔐 Permissions Update\nPermissions have been completely reworked:\n\nClearer access for each department\nBetter separation between staff, members, and visitors\nImproved security on staff & development channels\nScene and RF channels now have proper access control\n\nPlease re-check your roles and make sure everything looks correct.\n\nIf you’re missing a role or can’t access something you should be able to, open a ticket.\nThanks for your patience while we made these changes.\n\nEnjoy the new layout and updated bot!\n— Management Team"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 10,
-              "content": "-# Announced by @noah • Sat, 10 Oct 2026 14:25:02 GMT"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 12,
-              "items": [
-                {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558485517509595136/divider_bar.png?ex=6b3665be&is=6b35143e&hm=c84a511f14ce7654c41e61040b3458d1510d2c40c57b1efb36c92794f0b9e4e7&",
-                  "description": ""
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "componentsV2": true,
-      "attachments": 0,
-      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1558485518033879140"
     }
   ]
 }

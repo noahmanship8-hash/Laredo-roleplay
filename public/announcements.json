@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-31T22:16:54.229Z",
+  "updated": "2027-01-01T02:50:39.830Z",
   "guildId": "1554210300377563226",
   "channelId": "1554214242432065598",
   "announcements": [
+    {
+      "id": "1588335817812877394",
+      "timestamp": "2026-12-31T23:19:28.819000+00:00",
+      "edited": false,
+      "author": {
+        "name": "Gameclipsps5",
+        "avatar": "https://cdn.discordapp.com/avatars/1412451869636300883/2e577921c5a48736a54886dee0a2c0a9.png?size=64"
+      },
+      "content": "🎉 Happy new year @everyone 🎉",
+      "embeds": [],
+      "components": [],
+      "componentsV2": false,
+      "attachments": 0,
+      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1588335817812877394"
+    },
     {
       "id": "1588002279703974004",
       "timestamp": "2026-12-31T01:14:07.137000+00:00",
@@ -240,7 +255,7 @@
               "type": 12,
               "items": [
                 {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b379c52&is=6b364ad2&hm=144318321b68676e648c6ab50f774c4e1e1b250a167421f56bd23a1c9736006a&",
+                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1562442874795069440/divider_bar.png?ex=6b384512&is=6b36f392&hm=c5db9f648372686f489310acb9a83a85f43b3fa769e0f3d8c1a1d1b97852a073&",
                   "description": ""
                 }
               ]
@@ -251,60 +266,6 @@
       "componentsV2": true,
       "attachments": 0,
       "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1562442875734724719"
-    },
-    {
-      "id": "1558901767926714510",
-      "timestamp": "2026-10-11T17:59:04.468000+00:00",
-      "edited": false,
-      "author": {
-        "name": "Laredo Utilities",
-        "avatar": "https://cdn.discordapp.com/avatars/1557826800661307513/1bfa2b783f0a5c560691b762fb756c26.png?size=64"
-      },
-      "content": "",
-      "embeds": [],
-      "components": [
-        {
-          "type": 17,
-          "components": [
-            {
-              "type": 10,
-              "content": "## 📢 # LAREDO ROLEPLAY UPDATE"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 10,
-              "content": "We have some exciting updates for the community!\n\n## 🧭 New Staff Chain of Command\nOur new chain of command makes it clearer who to contact and how staff concerns are handled:\n\n**Owner → Leadership → Executive Team → Internal Affairs → Management → Supervisory → Administrators → Moderators**\n\nFor routine questions or concerns, contact the next rank above you. If your concern involves that person, take it to the next level.\n\n> **Community Manager, Server Developer, and Discord Developer** are specialist roles outside the chain unless they also hold a staff rank.\n\n## 🌟 New Leadership\nPlease welcome our new **Leadership team**! They’ll help guide staff and support the community as we continue to grow.\n\n## 🚒 Laredo Fire Department Liveries\nNew **Laredo Fire Department liveries** are now available!\n\n## 🌐 Applications, Chain of Command & Website\nYou can find the **applications**, **chain of command**, and **website** in #📘┃information・🍂.\n\n> Moderator applications are open! You can access the application in #📘┃apply・🍂. Please check the requirements before applying.\n\nThank you for being part of **Laredo Roleplay**. We look forward to seeing you in the community!"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 10,
-              "content": "-# Announced by @noah • Sun, 11 Oct 2026 17:59:04 GMT"
-            },
-            {
-              "type": 14,
-              "divider": true
-            },
-            {
-              "type": 12,
-              "items": [
-                {
-                  "url": "https://cdn.discordapp.com/attachments/1554214242432065598/1558901767499030658/divider_bar.png?ex=6b37e968&is=6b3697e8&hm=d8ae1373c51cfeb10da902278c1f7fed283bb47f12b433a2039b51abb782e78e&",
-                  "description": ""
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "componentsV2": true,
-      "attachments": 0,
-      "url": "https://discord.com/channels/1554210300377563226/1554214242432065598/1558901767926714510"
     }
   ]
 }
